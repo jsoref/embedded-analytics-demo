@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<!--[if lt IE 7]>      <html class="no-js lt-ie9 lt-ie8 lt-ie7"> <![endif]-->
+<!--[if IE 7]>         <html class="no-js lt-ie9 lt-ie8"> <![endif]-->
+<!--[if IE 8]>         <html class="no-js lt-ie9"> <![endif]-->
+<!--[if gt IE 8]>      <html class="no-js"> <!--<![endif]-->
+<html>
+    <head>
+        <meta charset="utf-8">
+        <meta http-equiv="X-UA-Compatible" content="IE=edge">
+        <title></title>
+        <meta name="description" content="">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <link rel="stylesheet" href="./styles.css">
+    </head>
+    <body>
+        <!--[if lt IE 7]>
+            <p class="browsehappy">You are using an <strong>outdated</strong> browser. Please <a href="#">upgrade your browser</a> to improve your experience.</p>
+        <![endif]-->
+        <h1>Embedded Analytics</h1>
+        <h2>This is a Js module hosted in a Framework app</h2>
+        <p>It inherits the page styling - fonts and background colors, etc.</p>
+
+        <!--
+            <div id="chart-wrapper1"></div>
+        <script type="module">
+        import {WalmartDensity} from "https://observablehq.observablehq.cloud/ea-example-walmart-density/walmart-density.js";
+        const t = document.querySelector("#chart-wrapper1");
+        t.appendChild(WalmartDensity());
+        </script>
+        
+        -->
+    
+
+        
+
+        <div id="chart-wrapper"></div>
+        <script type="module">
+        import {launchTimeline} from "https://observablehq.observablehq.cloud/framework-experiments/rocket-chart.js";
+        const target = document.querySelector("#chart-wrapper");
+        target.appendChild(await launchTimeline());
+        </script>
+
+        <h2>This is the iframe version for comparison</h2>
+        <p>It has a different font and background color from the original page.</p>
+
+        <iframe height="600" width="100%" scrolling="no" src="https://observablehq.observablehq.cloud/framework-experiments/rocket-embed"></iframe>
+
+     
+        
+        <script src="" async defer></script>
+    </body>
+</html>
